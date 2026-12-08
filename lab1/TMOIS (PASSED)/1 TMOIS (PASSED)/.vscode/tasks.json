@@ -1,0 +1,23 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build C++",
+            "type": "shell",
+            "command": "cl",
+            "args": [
+                "/Zi",
+                "/EHsc",
+                "main.cpp",
+                "/Fe:",
+                "a.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$msCompile"],
+            "detail": "Компиляция C++ программыс помощью MSVC"
+        }
+    ]
+}

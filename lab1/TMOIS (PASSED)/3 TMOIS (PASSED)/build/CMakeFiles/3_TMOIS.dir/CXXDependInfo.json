@@ -1,0 +1,27 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)/build",
+	"dir-cur-src" : "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)",
+	"dir-top-bld" : "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)/build",
+	"dir-top-src" : "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)/build/CMakeFiles/3_TMOIS.dir",
+	"sources" : 
+	{
+		"CMakeFiles/3_TMOIS.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)/main.cpp"
+		}
+	}
+}

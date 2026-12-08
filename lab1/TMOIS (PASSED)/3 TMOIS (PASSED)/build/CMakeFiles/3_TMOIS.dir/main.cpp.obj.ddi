@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\3_TMOIS.dir\\main.cpp.obj",
+            "outputs": [
+                "D:\\LABS\\TMOIS (PASSED)\\3 TMOIS (PASSED)\\build\\vc140.pdb",
+                "CMakeFiles\\3_TMOIS.dir\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}

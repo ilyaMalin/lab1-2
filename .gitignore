@@ -1,0 +1,21 @@
+# Служебные папки и кэш Visual Studio
+.vs/
+*.ipch
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Скомпилированные файлы C++ и папки сборки
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Программа Protege
+**/Protege-5.6.7/
+

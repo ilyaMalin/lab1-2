@@ -1,0 +1,3 @@
+D:/LABS/OAiP/6 OAiP (PROCESS)/cmake-build-debug/CMakeFiles/6_OAiP__PROCESS_.dir
+D:/LABS/OAiP/6 OAiP (PROCESS)/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/LABS/OAiP/6 OAiP (PROCESS)/cmake-build-debug/CMakeFiles/rebuild_cache.dir

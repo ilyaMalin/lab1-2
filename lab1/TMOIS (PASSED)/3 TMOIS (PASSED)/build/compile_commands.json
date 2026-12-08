@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od -std:c++20 -MDd -RTC1 -Zi @CMakeFiles\\3_TMOIS.dir\\main.cpp.obj.modmap /FoCMakeFiles\\3_TMOIS.dir\\main.cpp.obj /FdCMakeFiles\\3_TMOIS.dir\\ /FS -c \"D:\\LABS\\TMOIS (PASSED)\\3 TMOIS (PASSED)\\main.cpp\"",
+  "file": "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)/main.cpp",
+  "output": "D:/LABS/TMOIS (PASSED)/3 TMOIS (PASSED)/build/CMakeFiles/3_TMOIS.dir/main.cpp.obj"
+}
+]

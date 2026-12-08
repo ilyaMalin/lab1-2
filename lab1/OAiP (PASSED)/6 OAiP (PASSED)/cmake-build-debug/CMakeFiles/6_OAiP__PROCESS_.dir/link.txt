@@ -1,0 +1,3 @@
+"C:\Program Files\JetBrains\CLion 2025.2.1\bin\cmake\win\x64\bin\cmake.exe" -E rm -f CMakeFiles\6_OAiP__PROCESS_.dir/objects.a
+C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\ar.exe qc CMakeFiles\6_OAiP__PROCESS_.dir/objects.a @CMakeFiles\6_OAiP__PROCESS_.dir\objects1.rsp
+C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\G__~1.EXE -g -Wl,--whole-archive CMakeFiles\6_OAiP__PROCESS_.dir/objects.a -Wl,--no-whole-archive -o 6_OAiP__PROCESS_.exe -Wl,--out-implib,lib6_OAiP__PROCESS_.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\6_OAiP__PROCESS_.dir\linkLibs.rsp
